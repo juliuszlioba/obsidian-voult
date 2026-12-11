@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "Skills/Brainstorming.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Welcome"
+              "title": "Brainstorming"
             }
           }
         ]
@@ -196,15 +196,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "417c95ee9fed7a96",
+  "active": "9169c05972463b8f",
   "lastOpenFiles": [
     "Welcome.md",
     "Skills/Brainstorming.md",
     "Skills/Chrome DevTools MCP.md",
     "Skills/Gemini Frontend Design.md",
-    "Skills/Modern Web Guidance.md",
+    "Skills/Impeccable.md",
+    "Skills/Find skills.md",
     "Skills/Taste Skill.md",
-    "Welcome.md",
+    "Skills/Modern Web Guidance.md",
     "Skills"
   ]
 }
