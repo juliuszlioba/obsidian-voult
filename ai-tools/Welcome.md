@@ -14,7 +14,6 @@ Taste Skill
 Gemini Frontend Design: one clear look from top to bottom
 [[Gemini Frontend Design]]
 
-
 ## Other
 
 Brainstorming
