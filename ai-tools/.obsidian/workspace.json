@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Readme.md",
+                "file": "Welcome.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Readme"
+              "title": "Welcome"
             }
           }
         ]
@@ -115,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Readme.md",
+                "file": "Welcome.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Readme.md",
+                "file": "Welcome.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,14 +196,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9169c05972463b8f",
+  "active": "64d0b59fdd944840",
   "lastOpenFiles": [
+    "Welcome.md",
     "Skills/Brainstorming.md",
     "Skills/Chrome DevTools MCP.md",
     "Skills/Gemini Frontend Design.md",
     "Skills/Modern Web Guidance.md",
     "Skills/Taste Skill.md",
-    "Readme.md",
     "Welcome.md",
     "Skills"
   ]
