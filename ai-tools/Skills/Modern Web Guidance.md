@@ -19,5 +19,5 @@ npx modern-web-guidance@latest install
 ## Basic use
 
 ```
-use $modern-web-guidance check this whole app
+use $modern-web-guidance to check this whole app
 ```
