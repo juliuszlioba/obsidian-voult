@@ -23,8 +23,13 @@ Install this mcp for this project
 }
 ```
 
-then follow install instruction and start new session afterwards
+then follow install
 
+```
+npx -y chrome-devtools-mcp@latest
+```
+
+ start new session afterwards
 ## Basic use
 
 ```
