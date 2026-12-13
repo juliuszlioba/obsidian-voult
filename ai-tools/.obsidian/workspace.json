@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "51e67319308a0277",
+        "id": "401b7b2980182c87",
         "type": "tabs",
         "children": [
           {
-            "id": "2bcd0f20371ba996",
+            "id": "d47d3e693d155f7e",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -76,7 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 299.1000061035156
+    "width": 298.5
   },
   "right": {
     "id": "21a7eb6036385e1e",
@@ -194,13 +194,17 @@
   },
   "active": "417c95ee9fed7a96",
   "lastOpenFiles": [
-    "Skills/Chrome DevTools MCP.md",
-    "Skills/Modern Web Guidance.md",
-    "Skills/Find skills.md",
-    "Skills/Taste Skill.md",
-    "Welcome.md",
-    "Skills/Brainstorming.md",
     "Skills/Gemini Frontend Design.md",
+    "Index.md",
+    "Skills/Emil Kowalski Skills.md",
+    "Skills/Taste Skill.md",
+    "Skills/Chrome DevTools MCP.md",
+    "Skills/Interfaces The Design Engineering Magazine.md",
+    "Skills/Modern Web Guidance.md",
+    "Skills/Brainstorming.md",
+    "Skills/Garden Skills.md",
+    "Skills/Designer Skills Collection.md",
+    "Skills/Find skills.md",
     "Skills/Impeccable.md",
     "Skills"
   ]
