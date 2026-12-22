@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "401b7b2980182c87",
+        "id": "7383f501d6217295",
         "type": "tabs",
         "children": [
           {
-            "id": "d47d3e693d155f7e",
+            "id": "de9ded1cca0f9573",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Index.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Index"
+              "title": "New tab"
             }
           }
         ]
@@ -196,14 +192,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d47d3e693d155f7e",
+  "active": "de9ded1cca0f9573",
   "lastOpenFiles": [
-    "Templates/Skill template.md",
-    "Skill catalog.base",
-    "Skills/Untitled.md",
-    "Skills/Designer Skills Collection.md",
-    "Skills/Taste Skill.md",
     "Index.md",
+    "Skill catalog.base",
+    "Skills/Designer Skills Collection.md",
+    "Templates/Skill template.md",
+    "Skills/Untitled.md",
+    "Skills/Taste Skill.md",
     "Skills/Chrome DevTools MCP.md",
     "Skills/Brainstorming.md",
     "Templates",
