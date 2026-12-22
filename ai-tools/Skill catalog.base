@@ -1,0 +1,83 @@
+filters:
+  and:
+    - file.inFolder("Skills")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: Resource
+  summary:
+    displayName: When to use
+  kind:
+    displayName: Type
+  category:
+    displayName: Category
+  source:
+    displayName: Source
+views:
+  - type: table
+    name: All resources
+    order:
+      - file.name
+      - summary
+      - category
+      - kind
+      - source
+    sort:
+      - property: category
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 240
+      note.summary: 440
+  - type: table
+    name: Skills
+    filters: kind == "Skill"
+    order:
+      - file.name
+      - summary
+      - category
+      - kind
+      - source
+    sort:
+      - property: category
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 240
+      note.summary: 440
+  - type: table
+    name: Collections
+    filters: kind == "Collection"
+    order:
+      - file.name
+      - summary
+      - category
+      - kind
+      - source
+    sort:
+      - property: category
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 240
+      note.summary: 440
+  - type: table
+    name: Tools
+    filters: kind == "CLI" || kind == "MCP server"
+    order:
+      - file.name
+      - summary
+      - category
+      - kind
+      - source
+    sort:
+      - property: category
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 240
+      note.summary: 440

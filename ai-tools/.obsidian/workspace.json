@@ -11,10 +11,14 @@
             "id": "d47d3e693d155f7e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Index.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Index"
             }
           }
         ]
@@ -178,7 +182,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 357.5
+    "width": 336.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -192,18 +196,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "417c95ee9fed7a96",
+  "active": "d47d3e693d155f7e",
   "lastOpenFiles": [
-    "Skills/Gemini Frontend Design.md",
-    "Index.md",
-    "Skills/Emil Kowalski Skills.md",
+    "Templates/Skill template.md",
+    "Skill catalog.base",
+    "Skills/Untitled.md",
+    "Skills/Designer Skills Collection.md",
     "Skills/Taste Skill.md",
+    "Index.md",
     "Skills/Chrome DevTools MCP.md",
+    "Skills/Brainstorming.md",
+    "Templates",
+    "Skills/Gemini Frontend Design.md",
+    "Skills/Emil Kowalski Skills.md",
     "Skills/Interfaces The Design Engineering Magazine.md",
     "Skills/Modern Web Guidance.md",
-    "Skills/Brainstorming.md",
     "Skills/Garden Skills.md",
-    "Skills/Designer Skills Collection.md",
     "Skills/Find skills.md",
     "Skills/Impeccable.md",
     "Skills"

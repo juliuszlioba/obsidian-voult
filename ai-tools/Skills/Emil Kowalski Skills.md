@@ -1,4 +1,15 @@
+---
+category: "Design"
+kind: "Collection"
+summary: "Start with emil-design-eng for general UI work."
+source: "https://aiforui.dev/skills"
+---
+
+[[Index|← Skill library]]
+
 AI Skills for Building Better Interfaces By Emil Kowalski, for people who want to build beautiful things.
+
+## Source
 
 https://aiforui.dev/skills
 

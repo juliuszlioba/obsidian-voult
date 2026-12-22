@@ -1,8 +1,17 @@
+---
+category: "Design"
+kind: "Skill"
+summary: "Critique an existing interface, polish details, and audit the result."
+source: "https://github.com/pbakaus/impeccable"
+---
+
+[[Index|← Skill library]]
+
 The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`.
 
-## Repository
+## Source
 
-[https://github.com/GoogleChrome/modern-web-guidance](https://github.com/pbakaus/impeccable)
+https://github.com/pbakaus/impeccable
 
 ## Install
 

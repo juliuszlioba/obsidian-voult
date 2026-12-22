@@ -1,38 +1,32 @@
-## Design
+# AI agent skills
 
-Taste Skill
-[[Taste Skill]]
+[[Skill catalog.base|Search and filter the catalog]] · [[Skill template|New entry template]]
 
-Gemini Frontend Design: one clear look from top to bottom
-[[Gemini Frontend Design]]
+## Browse by task
 
-The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-**[impeccable](https://github.com/pbakaus/impeccable)**
+### Plan a feature
 
-AI Skills for Building Better Interfaces By Emil Kowalski, for people who want to build beautiful things.
-[[Emil Kowalski Skills]]
+- [[Brainstorming]] — Turn a rough idea into a design through guided questions.
 
-Garden Skills: A curated collection of production-ready [Agent Skills](https://support.claude.com/en/articles/12512176-what-are-skills)
-[[Garden Skills]]
+### Design an interface
 
-Interfaces The Design Engineering Magazine:A collection of agent skills that help you build great interfaces.
-[[Interfaces The Design Engineering Magazine]]
+- [[Gemini Frontend Design]] — Choose a visual direction and carry it through type, color, imagery, and motion.
+- [[Taste Skill]] — Build a distinctive layout and check spacing on mobile.
+- [[Impeccable]] — Critique an existing interface, polish details, and audit the result.
+- [[Emil Kowalski Skills]] — Start with emil-design-eng for general UI work.
+- [[Interfaces The Design Engineering Magazine]] — Browse interface skills from Interfaces magazine.
+- [[Designer Skills Collection]] — Explore tools for research, design systems, interaction, and delivery.
 
-Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.
-[[Designer Skills Collection]]
+### Check a website
 
-## Performance
+- [[Modern Web Guidance]] — Check accessibility, responsive layouts, and loading performance.
+- [[Chrome DevTools MCP]] — Measure page speed in Chrome and investigate bottlenecks.
 
-Modern Web Guidance: up-to-date advice from the people who make the browsers
-[[Modern Web Guidance]]
+### Find more skills
 
-Chrome DevTools MCP: check how fast your site really is
-[[Chrome DevTools MCP]]
+- [[Find skills]] — Find and install agent skills with the skills CLI.
+- [[Garden Skills]] — Browse skills for Claude Code, Cursor, Codex, and other agents.
 
-## Other
+## Add a resource
 
-Brainstorming
-[[Brainstorming]]
-
-find-skills
-[[Find skills]]
+Create a note in `Skills` and use **Templates → Insert template** to insert [[Skill template]]. Fill in the properties and keep any useful setup steps or examples. The catalog picks up new notes automatically. Add a link above for a shortcut.
